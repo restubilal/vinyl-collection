@@ -1,0 +1,13 @@
+[
+  { "id": "ravyn-lenae-birds-eye", "artist": "Ravyn Lenae", "album": "Bird's Eye", "accent": "#d9edff", "genre": "R&B / Soul", "releaseYear": "2024" },
+  { "id": "oliver-tree-cowboy-tears", "artist": "Oliver Tree", "album": "Cowboy Tears", "accent": "#ffe2b8", "genre": "Alternative", "releaseYear": "2022" },
+  { "id": "lana-del-rey-born-to-die", "artist": "Lana Del Rey", "album": "Born To Die", "accent": "#ead7e9", "genre": "Alternative", "releaseYear": "2012" },
+  { "id": "olivia-rodrigo-you-seem-pretty-sad", "artist": "Olivia Rodrigo", "album": "You Seem Pretty Sad for a Girl", "accent": "#ffe0db", "genre": "Pop", "releaseYear": "2023" },
+  { "id": "madison-beer-locket", "artist": "Madison Beer", "album": "Locket", "accent": "#e5defe", "genre": "Pop", "releaseYear": "2024" },
+  { "id": "olivia-rodrigo-sour", "artist": "Olivia Rodrigo", "album": "SOUR", "accent": "#dce8ff", "genre": "Pop", "releaseYear": "2021", "pressing": "Ego Crush Yellow", "vinylColor": "#f2d34f" },
+  { "id": "olivia-rodrigo-guts", "artist": "Olivia Rodrigo", "album": "GUTS", "accent": "#d9d8ff", "genre": "Pop", "releaseYear": "2023", "pressing": "Green translucent vinyl", "vinylColor": "#70b98a" },
+  { "id": "radiohead-ok-computer", "artist": "Radiohead", "album": "OK Computer", "accent": "#dfe4e6", "genre": "Alternative", "releaseYear": "1997" },
+  { "id": "yoasobi-the-book-3", "artist": "YOASOBI", "album": "THE BOOK 3", "accent": "#f6e0b9", "genre": "J-Pop", "releaseYear": "2023", "pressing": "Yellow translucent vinyl", "vinylColor": "#f0cd4b" },
+  { "id": "lorde-virgin", "artist": "Lorde", "album": "Virgin", "accent": "#ded9ed", "genre": "Pop", "releaseYear": "2025", "collectionId": 1810905299 },
+  { "id": "blackpink-the-album-pink-vinyl", "artist": "BLACKPINK", "album": "THE ALBUM", "accent": "#f6b6ce", "genre": "K-Pop", "releaseYear": "2020", "pressing": "Pink vinyl", "vinylColor": "#f29abc" }
+]
